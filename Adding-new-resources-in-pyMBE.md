@@ -50,5 +50,7 @@ Output:
 ```
 
 **References:**
+
 [^fair-data-wikipedia]: Concise summary of FAIR data on Wikipedia: https://en.wikipedia.org/wiki/FAIR_data
+
 [^fair-data-wilkinson]: Wilkinson et al. 2016. "The FAIR Guiding Principles for scientific data management and stewardship". *Scientific Data. 3*(1): 160018. doi:[10.1038/SDATA.2016.18](https://doi.org/10.1038%2FSDATA.2016.18)
