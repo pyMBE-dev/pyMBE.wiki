@@ -1,7 +1,12 @@
 pyMBE uses [Codecov](https://github.com/marketplace/actions/codecov) to analyze the coverage of the code of the module.
 The code coverage reports are now uploaded to https://app.codecov.io/gh/pyMBE-dev/pyMBE and written to the commit status (green checkmark or red cross).
 
-One can generate the code coverage report locally with the following commands:
+To run locally the unit tests of pyMBE to check its coverage, first one needs to install the package `coverage`:
+```sh
+pip install coverage
+```
+
+Then, one can generate the code coverage report locally with the following commands:
 ```sh
 make -j8 unit_tests COVERAGE=1
 make coverage_html
