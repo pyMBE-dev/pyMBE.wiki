@@ -4,4 +4,3 @@
   <img alt="pyMBE logo" src="https://github.com/pyMBE-dev/pyMBE/blob/logos/logo_banner.png">
 </picture>
 
-Welcome to the pyMBE wiki!
